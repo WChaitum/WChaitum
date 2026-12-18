@@ -35,7 +35,6 @@ through scripting and modern management tools.
 ![Microsoft Intune](https://img.shields.io/badge/Microsoft_Intune-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Windows Autopilot](https://img.shields.io/badge/Windows_Autopilot-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Lenovo](https://img.shields.io/badge/Lenovo-FF0000?style=for-the-badge&logo=lenovo&logoColor=white)
 
 - Microsoft Intune
 - Windows Autopilot
