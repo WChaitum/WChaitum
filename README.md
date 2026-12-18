@@ -1,4 +1,4 @@
-# Hi 👋, I'm Wachira.C
+# Hi 👋, I'm WachiraC
 
 ### IT Support | Endpoint Management | Infrastructure & Automation
 
