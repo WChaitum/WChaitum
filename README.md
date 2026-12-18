@@ -1,8 +1,8 @@
-# Hi 👋, I'm WChaitum
+# Hi 👋, I'm Wachira.C
 
 ### IT Support | Endpoint Management | Infrastructure & Automation
 
-I'm an IT professional based in Thailand 🇹🇭, currently
+I'm an IT professional based in Thailand , currently
 working in IT Support and expanding my expertise in
 Endpoint Engineering, Infrastructure Administration,
 and IT Automation.
